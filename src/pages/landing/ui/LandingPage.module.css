@@ -1,0 +1,261 @@
+@import '@/shared/styles/breakpoints.css';
+.page {
+  width: 100%;
+}
+
+.hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+.heroLeft {
+  flex: 1;
+}
+
+.heroRight {
+  flex-shrink: 0;
+  width: 340px;
+}
+
+.h1 {
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--color-dark);
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin: 0 0 24px;
+}
+
+.mobileSubtitle {
+  display: none;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin: 0 0 24px;
+  line-height: 1.6;
+}
+
+.mobileSafetyText {
+  display: none;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin: 8px 0 0;
+}
+
+.badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.desktopOnly {
+  display: inline-flex;
+}
+
+.howItWorks {
+  background: var(--color-bg-page);
+  padding: 48px 24px;
+}
+
+.howItWorksInner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.card {
+  background: var(--color-white);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-dark);
+  margin: 0 0 8px;
+}
+
+.cardText {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.mobileSteps {
+  display: none;
+  flex-direction: column;
+  padding: 24px 16px;
+  background: var(--color-bg-page);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.mobileStepsTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-dark);
+  margin: 0 0 16px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--color-white);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.stepNumber {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--color-accent-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--color-dark);
+  flex-shrink: 0;
+}
+
+.stepTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-dark);
+  margin: 0 0 4px;
+}
+
+.stepText {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.safetyBlock {
+  background: var(--color-white);
+  border-radius: 16px;
+  padding: 16px;
+  margin-top: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.safetyTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-dark);
+  margin: 0 0 8px;
+}
+
+.safetyText {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: 1.6;
+}
+
+@media (--tablet-sm) {
+  .hero {
+    flex-direction: column;
+    padding: 40px 24px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (--mobile) {
+  /* Показать мобильные элементы */
+  .mobileSubtitle {
+    display: block;
+  }
+  .mobileSafetyText {
+    display: block;
+  }
+  .mobileSteps {
+    display: flex;
+  }
+
+  /* Скрыть десктопные элементы */
+  .subtitle {
+    display: none;
+  }
+  .badges {
+    display: none;
+  }
+  .howItWorks {
+    display: none;
+  }
+  .desktopOnly {
+    display: none;
+  }
+
+  /* Адаптив hero */
+  .hero {
+    flex-direction: column;
+    padding: 16px 16px;
+    gap: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .heroLeft {
+    width: 100%;
+  }
+  .h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+  }
+  .buttons {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
+  .mobileSteps {
+    padding: 16px 0;
+    width: 100%;
+  }
+
+  .mobileStepsTitle {
+    padding: 0 16px;
+  }
+
+  .step {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+  }
+
+  .safetyBlock {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

@@ -1,0 +1,337 @@
+.onboarding-page--step-3 .onboarding-feature-card--living {
+  gap: 14px;
+  padding: 10px;
+  border: 1px solid var(--color-summary-card-border);
+  border-radius: 18px;
+  background: var(--color-summary-card-bg);
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.onboarding-page--step-3 .step-3-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.onboarding-page--step-3 .step-3-group--conditions {
+  gap: 10px;
+}
+
+.onboarding-page--step-3 .step-3-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.onboarding-page--step-3 .step-3-label {
+  padding-left: 1px;
+  color: var(--color-summary-text);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.onboarding-page--step-3 .step-3-budget-visual {
+  display: none;
+}
+
+.onboarding-page--step-3 .step-3-section-title {
+  margin: 0;
+  color: var(--color-summary-title);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.onboarding-page--step-3 .step-3-conditions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.onboarding-page--step-3 .step-3-conditions-list--desktop {
+  display: none;
+}
+
+.onboarding-page--step-3 .step-3-condition {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  border: none;
+  padding: 0;
+  background: transparent;
+  color: var(--color-summary-note-text);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+}
+
+.onboarding-page--step-3 .step-3-condition-checkbox.ant-checkbox-wrapper {
+  margin-inline-end: 0;
+}
+
+.onboarding-page--step-3 .step-3-condition-checkbox .ant-checkbox {
+  display: none;
+}
+
+.onboarding-page--step-3 .step-3-condition-checkbox.ant-checkbox-wrapper > span:last-child {
+  display: inline-flex;
+  align-items: center;
+  gap: inherit;
+  padding-inline-start: 0;
+}
+
+.onboarding-page--step-3 .step-3-condition-checkbox.ant-checkbox-wrapper:hover,
+.onboarding-page--step-3 .step-3-condition-checkbox.ant-checkbox-wrapper:focus,
+.onboarding-page--step-3 .step-3-condition-checkbox.ant-checkbox-wrapper:active {
+  color: var(--color-summary-note-text);
+}
+
+.onboarding-page--step-3 .step-3-condition__box {
+  width: 15px;
+  height: 15px;
+  border: 1px solid var(--color-onboarding-checkbox-border);
+  border-radius: 4px;
+  background: var(--color-onboarding-checkbox-bg);
+  box-shadow: var(--color-onboarding-checkbox-shadow);
+  flex: 0 0 auto;
+}
+
+.onboarding-page--step-3 .step-3-condition.is-checked .step-3-condition__box,
+.onboarding-page--step-3
+  .step-3-condition-checkbox.ant-checkbox-wrapper-checked
+  .step-3-condition__box {
+  border-color: var(--color-summary-tag-bg);
+  background: var(--color-summary-tag-bg);
+  box-shadow: none;
+}
+
+.onboarding-page--step-3 .step-3-ideal-field {
+  display: none;
+}
+
+.onboarding-page--step-3 .rm-form-error {
+  font-size: 10px;
+}
+
+@media (min-width: 901px) {
+  .onboarding-page--step-3 .step-3-group {
+    gap: 5px;
+  }
+
+  .onboarding-page--step-3 .step-3-group--conditions {
+    gap: 8px;
+  }
+
+  .onboarding-page--step-3 .step-3-field {
+    gap: 6px;
+  }
+
+  .onboarding-page--step-3 .step-3-label {
+    padding-left: 0;
+    color: var(--color-onboarding-label-desktop);
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .onboarding-page--step-3 .step-3-input--budget-mobile {
+    display: block;
+    width: 260px;
+    max-width: 100%;
+  }
+
+  .onboarding-page--step-3 .step-3-budget-visual {
+    display: none;
+  }
+
+  .onboarding-page--step-3 .step-3-budget-track {
+    position: relative;
+    width: 100%;
+    height: 5px;
+    border-radius: 999px;
+    background: var(--color-onboarding-input-border-md);
+    overflow: hidden;
+  }
+
+  .onboarding-page--step-3 .step-3-budget-fill {
+    position: absolute;
+    top: 0;
+    left: 22%;
+    width: 56%;
+    height: 100%;
+    border-radius: 999px;
+    background: var(--color-onboarding-budget-fill);
+  }
+
+  .onboarding-page--step-3 .step-3-group:nth-of-type(2) .step-3-input,
+  .onboarding-page--step-3 .step-3-group:nth-of-type(3) .step-3-input {
+    width: 260px;
+    max-width: 100%;
+  }
+
+  .onboarding-page--step-3 .step-3-section-title {
+    font-size: 18px;
+    line-height: 1;
+  }
+
+  .onboarding-page--step-3 .step-3-conditions-list--mobile {
+    display: none;
+  }
+
+  .onboarding-page--step-3 .step-3-conditions-list--desktop {
+    display: flex;
+    gap: 7px;
+  }
+
+  .onboarding-page--step-3 .step-3-condition {
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .onboarding-page--step-3 .step-3-condition-checkbox.ant-checkbox-wrapper > span:last-child {
+    gap: inherit;
+  }
+
+  .onboarding-page--step-3 .step-3-condition__box {
+    width: 13px;
+    height: 13px;
+    border-radius: 4px;
+  }
+
+  .onboarding-page--step-3 .step-3-ideal-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 388px;
+    max-width: 100%;
+  }
+
+  .onboarding-page--step-3 .step-3-ideal-textarea {
+    width: 100%;
+    min-height: 66px;
+    resize: none;
+    padding: 10px 12px;
+    border: 1px solid var(--color-onboarding-textarea-border);
+    border-radius: 14px;
+    background: var(--color-white);
+    color: var(--color-summary-value);
+    font-size: 12px;
+    outline: none;
+    box-shadow: none;
+  }
+
+  .onboarding-page--step-3 .step-3-ideal-textarea.ant-input,
+  .onboarding-page--step-3 .step-3-ideal-textarea.ant-input:hover,
+  .onboarding-page--step-3 .step-3-ideal-textarea.ant-input:focus,
+  .onboarding-page--step-3 .step-3-ideal-textarea.ant-input:focus-within,
+  .onboarding-page--step-3 .step-3-ideal-textarea.ant-input.ant-input-focused {
+    border-color: #dfe3e7;
+    background: var(--color-white);
+    box-shadow: none;
+    outline: none;
+  }
+
+  .onboarding-page--step-3 .rm-form-error {
+    font-size: 10px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .onboarding-page--step-3 .step-3-group {
+    gap: 14px;
+  }
+
+  .onboarding-page--step-3 .step-3-group--conditions {
+    gap: 16px;
+  }
+
+  .onboarding-page--step-3 .step-3-field {
+    gap: 10px;
+    width: 100%;
+  }
+
+  .onboarding-page--step-3 .step-3-label {
+    color: var(--color-onboarding-label-lg);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .onboarding-page--step-3 .step-3-input--budget-mobile {
+    width: 100%;
+    max-width: none;
+  }
+
+  .onboarding-page--step-3 .step-3-group:nth-of-type(2) .step-3-input,
+  .onboarding-page--step-3 .step-3-group:nth-of-type(3) .step-3-input {
+    width: 100%;
+    max-width: none;
+  }
+
+  .onboarding-page--step-3 .step-3-section-title {
+    font-size: 28px;
+    line-height: 1.1;
+  }
+
+  .onboarding-page--step-3 .step-3-conditions-list--desktop {
+    gap: 12px;
+  }
+
+  .onboarding-page--step-3 .step-3-condition {
+    gap: 10px;
+    font-size: 15px;
+    line-height: 1.35;
+  }
+
+  .onboarding-page--step-3 .step-3-condition-checkbox.ant-checkbox-wrapper > span:last-child {
+    gap: inherit;
+  }
+
+  .onboarding-page--step-3 .step-3-condition__box {
+    width: 18px;
+    height: 18px;
+    border-radius: 5px;
+  }
+
+  .onboarding-page--step-3 .step-3-ideal-field {
+    gap: 10px;
+    width: 100%;
+    max-width: none;
+  }
+
+  .onboarding-page--step-3 .step-3-ideal-textarea {
+    width: 100%;
+    min-height: 104px;
+    padding: 16px 18px;
+    border: 1px solid var(--color-onboarding-input-border-lg);
+    border-radius: 18px;
+    background: var(--color-onboarding-input-gradient);
+    box-shadow: var(--color-onboarding-shadow-lg), var(--color-onboarding-shadow-inset);
+    font-size: 15px;
+    line-height: 1.5;
+    resize: none;
+  }
+
+  .onboarding-page--step-3 .step-3-ideal-textarea.ant-input,
+  .onboarding-page--step-3 .step-3-ideal-textarea.ant-input:hover,
+  .onboarding-page--step-3 .step-3-ideal-textarea.ant-input:focus,
+  .onboarding-page--step-3 .step-3-ideal-textarea.ant-input:focus-within,
+  .onboarding-page--step-3 .step-3-ideal-textarea.ant-input.ant-input-focused {
+    border-color: #d8dde3;
+    background: var(--color-onboarding-input-gradient);
+    box-shadow: var(--color-onboarding-shadow-lg), var(--color-onboarding-shadow-inset);
+    outline: none;
+  }
+
+  .onboarding-page--step-3 .rm-form-error {
+    font-size: 12px;
+  }
+
+  .onboarding-page--step-3 .step-3-actions {
+    margin-top: 8px;
+    gap: 14px;
+  }
+}

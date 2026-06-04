@@ -1,0 +1,279 @@
+.onboarding-page--step-1 .rm-form-card--profile {
+  gap: 14px;
+  padding: 10px;
+  border: 1px solid var(--color-summary-card-border);
+  border-radius: 18px;
+  background: var(--color-summary-card-bg);
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.onboarding-page--step-1 .rm-form-grid {
+  gap: 14px;
+}
+
+.onboarding-page--step-1 .rm-form-field {
+  gap: 6px;
+}
+
+.onboarding-page--step-1 .rm-form-label {
+  padding-left: 1px;
+  color: var(--color-summary-text);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.onboarding-page--step-1 .rm-form-input {
+  min-height: 40px;
+  padding: 0 13px;
+  border: 1px solid var(--color-onboarding-input-border-sm);
+  border-radius: 18px;
+  background: var(--color-white);
+  box-shadow: var(--color-onboarding-shadow-sm);
+  color: var(--color-summary-value);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.onboarding-page--step-1 .rm-form-input::placeholder {
+  color: var(--color-onboarding-placeholder);
+}
+
+.onboarding-page--step-1 .rm-form-input.ant-input,
+.onboarding-page--step-1 .rm-form-textarea.ant-input,
+.onboarding-page--step-1 .rm-form-input.ant-input:hover,
+.onboarding-page--step-1 .rm-form-textarea.ant-input:hover,
+.onboarding-page--step-1 .rm-form-input.ant-input:focus,
+.onboarding-page--step-1 .rm-form-textarea.ant-input:focus,
+.onboarding-page--step-1 .rm-form-input.ant-input:focus-within,
+.onboarding-page--step-1 .rm-form-textarea.ant-input:focus-within,
+.onboarding-page--step-1 .rm-form-input.ant-input.ant-input-focused,
+.onboarding-page--step-1 .rm-form-textarea.ant-input.ant-input-focused {
+  border-color: #e0e1e4;
+  background: var(--color-white);
+  box-shadow: var(--color-onboarding-shadow-sm);
+  outline: none;
+}
+
+.onboarding-page--step-1 .rm-form-textarea {
+  min-height: 40px;
+  padding-top: 11px;
+  padding-bottom: 11px;
+  border-radius: 18px;
+  resize: none;
+  line-height: 1.35;
+}
+
+.onboarding-page--step-1 .rm-form-error {
+  font-size: 10px;
+}
+
+@media (min-width: 901px) {
+  .onboarding-page--step-1 .rm-form-card--profile {
+    gap: 0;
+    width: 596px;
+    max-width: 100%;
+    min-height: 392px;
+    padding: 16px 14px;
+    border: 1px solid var(--color-onboarding-card-border-desktop);
+    border-radius: 22px;
+    background: var(--color-onboarding-card-bg-desktop);
+    box-shadow: none;
+  }
+
+  .onboarding-page--step-1 .rm-form-grid {
+    gap: 18px;
+    width: 100%;
+    max-width: none;
+  }
+
+  .onboarding-page--step-1 .rm-form-field {
+    gap: 8px;
+  }
+
+  .onboarding-page--step-1 .rm-form-field--bio {
+    display: flex;
+  }
+
+  .onboarding-page--step-1 .rm-form-label {
+    padding-left: 0;
+    color: var(--color-onboarding-label-desktop);
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .onboarding-page--step-1 .rm-form-input {
+    min-height: 38px;
+    padding: 0 14px;
+    border: 1px solid var(--color-onboarding-input-border-md);
+    border-radius: 999px;
+    background: var(--color-onboarding-input-bg-md);
+    box-shadow: var(--color-onboarding-shadow-md);
+    color: var(--color-summary-value);
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  .onboarding-page--step-1 .rm-form-input.ant-input,
+  .onboarding-page--step-1 .rm-form-textarea.ant-input,
+  .onboarding-page--step-1 .rm-form-input.ant-input:hover,
+  .onboarding-page--step-1 .rm-form-textarea.ant-input:hover,
+  .onboarding-page--step-1 .rm-form-input.ant-input:focus,
+  .onboarding-page--step-1 .rm-form-textarea.ant-input:focus,
+  .onboarding-page--step-1 .rm-form-input.ant-input:focus-within,
+  .onboarding-page--step-1 .rm-form-textarea.ant-input:focus-within,
+  .onboarding-page--step-1 .rm-form-input.ant-input.ant-input-focused,
+  .onboarding-page--step-1 .rm-form-textarea.ant-input.ant-input-focused {
+    border-color: #dadde1;
+    background: var(--color-onboarding-input-bg-md);
+    box-shadow: var(--color-onboarding-shadow-md);
+    outline: none;
+  }
+
+  .rm-shell--step-1 .rm-shell__nav-pill {
+    border: 1px solid var(--color-onboarding-nav-border);
+    background: var(--color-white);
+    color: var(--color-onboarding-nav-text);
+  }
+}
+
+@media (min-width: 1024px) {
+  .onboarding-page--step-1 .rm-form-grid {
+    gap: 20px;
+    width: 100%;
+    max-width: none;
+  }
+
+  .onboarding-page--step-1 .rm-form-field {
+    width: 100%;
+  }
+
+  .onboarding-page--step-1 .rm-form-input,
+  .onboarding-page--step-1 .rm-form-textarea {
+    width: 100%;
+  }
+
+  .onboarding-page--step-1 .rm-form-field {
+    gap: 10px;
+  }
+
+  .onboarding-page--step-1 .rm-form-label {
+    color: var(--color-onboarding-label-lg);
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .onboarding-page--step-1 .rm-form-input {
+    min-height: 56px;
+    padding: 0 18px;
+    border: 1px solid var(--color-onboarding-input-border-lg);
+    border-radius: 18px;
+    background: var(--color-onboarding-input-gradient);
+    box-shadow: var(--color-onboarding-shadow-lg), var(--color-onboarding-shadow-inset);
+    font-size: 15px;
+  }
+
+  .onboarding-page--step-1 .rm-form-input.ant-input,
+  .onboarding-page--step-1 .rm-form-textarea.ant-input,
+  .onboarding-page--step-1 .rm-form-input.ant-input:hover,
+  .onboarding-page--step-1 .rm-form-textarea.ant-input:hover,
+  .onboarding-page--step-1 .rm-form-input.ant-input:focus,
+  .onboarding-page--step-1 .rm-form-textarea.ant-input:focus,
+  .onboarding-page--step-1 .rm-form-input.ant-input:focus-within,
+  .onboarding-page--step-1 .rm-form-textarea.ant-input:focus-within,
+  .onboarding-page--step-1 .rm-form-input.ant-input.ant-input-focused,
+  .onboarding-page--step-1 .rm-form-textarea.ant-input.ant-input-focused {
+    border-color: #d8dde3;
+    background: var(--color-onboarding-input-gradient);
+    box-shadow: var(--color-onboarding-shadow-lg), var(--color-onboarding-shadow-inset);
+    outline: none;
+  }
+
+  .onboarding-page--step-1 .rm-form-textarea {
+    min-height: 104px;
+    padding: 16px 18px;
+    border-radius: 18px;
+    line-height: 1.5;
+  }
+
+  .onboarding-page--step-1 .rm-form-error {
+    font-size: 12px;
+  }
+
+  .onboarding-page--step-1 .onboarding-form-state {
+    padding: 18px 20px;
+    border-radius: 24px;
+  }
+
+  .onboarding-page--step-1 .onboarding-form-state__title {
+    margin-bottom: 8px;
+    font-size: 18px;
+  }
+
+  .onboarding-page--step-1 .onboarding-form-state__text {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .onboarding-page--step-1 .rm-form-section {
+    gap: 16px;
+  }
+
+  .onboarding-page--step-1 .rm-form-section__title {
+    font-size: 20px;
+  }
+
+  .onboarding-page--step-1 .rm-form-helper {
+    font-size: 14px;
+  }
+
+  .onboarding-page--step-1 .rm-form-choice-grid {
+    gap: 16px;
+  }
+
+  .onboarding-page--step-1 .onboarding-choice-card {
+    min-height: 116px;
+    padding: 20px;
+    border-radius: 24px;
+  }
+
+  .onboarding-page--step-1 .onboarding-choice-card-title {
+    font-size: 22px;
+  }
+
+  .onboarding-page--step-1 .onboarding-choice-card-description {
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  .onboarding-page--step-1 .rm-form-upload-row {
+    gap: 14px;
+  }
+
+  .onboarding-page--step-1 .rm-form-upload-button {
+    min-height: 50px;
+    padding: 0 20px;
+    border-radius: 18px;
+    font-size: 15px;
+  }
+
+  .onboarding-page--step-1 .rm-form-gallery {
+    gap: 14px;
+  }
+
+  .onboarding-page--step-1 .rm-form-gallery-item {
+    width: 108px;
+    height: 108px;
+    border-radius: 22px;
+  }
+
+  .onboarding-page--step-1 .rm-form-gallery-remove {
+    font-size: 13px;
+  }
+
+  .onboarding-page--step-1 .rm-form-actions {
+    margin-top: 8px;
+    gap: 14px;
+  }
+}
